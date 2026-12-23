@@ -21,6 +21,7 @@
   }
 
   let produtos = [];
+  let categoriaAtiva = 'Todos';
   let sacola = {}; // id -> quantidade
   const cartoes = new Map(); // id -> { botao, estoque }
   let focoAnterior = null;
@@ -48,15 +49,23 @@
   }
 
   /* ---------- Vitrine ---------- */
+  function unidade(p) {
+    return p.unidade || 'unidade';
+  }
+
+  function unidadePlural(p) {
+    return p.unidadePlural || `${unidade(p)}s`;
+  }
+
   function textoEstoque(p) {
     if (p.estoque <= 0) return 'Esgotado';
-    if (p.estoque === 1) return 'Última caixa!';
-    return `Restam ${p.estoque} caixas`;
+    if (p.estoque === 1) return `Última ${unidade(p)}!`;
+    return `Restam ${p.estoque} ${unidadePlural(p)}`;
   }
 
   function criarCartao(p) {
     const foto = p.imagem
-      ? el('img', { src: p.imagem, alt: `Caixa de sabonete Tododia ${p.nome}`, loading: 'lazy' })
+      ? el('img', { src: p.imagem, alt: `${p.linha} ${p.nome}`, loading: 'lazy' })
       : el('div', { class: 'sem-foto', style: `--cor:${p.cor || '#d9cbb8'}` },
           el('span', { text: `${p.nome} · foto em breve` }));
 
@@ -74,21 +83,54 @@
         el('p', { class: 'linha-produto', text: p.linha }),
         el('h3', { text: p.nome }),
         el('p', { class: 'descricao', text: p.descricao }),
-        el('p', { class: 'preco' }, brl.format(p.preco), el('small', { text: ' / caixa' })),
+        el('p', { class: 'preco' }, brl.format(p.preco), el('small', { text: ` / ${unidade(p)}` })),
         estoque,
         botao
       )
     );
   }
 
+  function desenharFiltros() {
+    const barra = $('#filtros');
+    if (!barra) return;
+    const categorias = ['Todos', ...new Set(produtos.map((p) => p.categoria).filter(Boolean))];
+    if (categorias.length <= 2) {
+      barra.replaceChildren();
+      return;
+    }
+    barra.replaceChildren(
+      ...categorias.map((cat) =>
+        el('button', {
+          type: 'button',
+          role: 'tab',
+          class: 'filtro',
+          'aria-selected': String(categoriaAtiva === cat),
+          text: cat,
+          onclick: () => {
+            categoriaAtiva = cat;
+            desenharFiltros();
+            desenharVitrine();
+            atualizarBotoes();
+          },
+        })
+      )
+    );
+  }
+
   function desenharVitrine() {
     const grade = $('#grade');
-    grade.replaceChildren(...produtos.map(criarCartao));
+    const visiveis = categoriaAtiva === 'Todos'
+      ? produtos
+      : produtos.filter((p) => p.categoria === categoriaAtiva);
+    cartoes.clear();
+    grade.replaceChildren(...visiveis.map(criarCartao));
   }
 
   function atualizarBotoes() {
     for (const p of produtos) {
-      const { botao } = cartoes.get(p.id);
+      const ref = cartoes.get(p.id);
+      if (!ref) continue;
+      const { botao } = ref;
       const noLimite = qtd(p.id) >= p.estoque;
       botao.disabled = noLimite;
       botao.textContent = p.estoque <= 0
@@ -287,6 +329,7 @@
     }
 
     carregar();
+    desenharFiltros();
     desenharVitrine();
     atualizar();
   }

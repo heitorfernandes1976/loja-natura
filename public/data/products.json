@@ -1,6 +1,9 @@
 [
   {
     "id": "camomila-lavanda",
+    "categoria": "Sabonetes",
+    "unidade": "caixa",
+    "unidadePlural": "caixas",
     "nome": "Chá de Camomila e Lavanda",
     "linha": "Tododia Todanoite",
     "preco": 34.9,
@@ -10,6 +13,9 @@
   },
   {
     "id": "alecrim-salvia",
+    "categoria": "Sabonetes",
+    "unidade": "caixa",
+    "unidadePlural": "caixas",
     "nome": "Alecrim e Sálvia",
     "linha": "Tododia",
     "preco": 34.9,
@@ -19,6 +25,9 @@
   },
   {
     "id": "gengibre-tangerina",
+    "categoria": "Sabonetes",
+    "unidade": "caixa",
+    "unidadePlural": "caixas",
     "nome": "Flor de Gengibre e Tangerina",
     "linha": "Tododia Energia",
     "preco": 34.9,
@@ -28,6 +37,9 @@
   },
   {
     "id": "manga-agua-de-coco",
+    "categoria": "Sabonetes",
+    "unidade": "caixa",
+    "unidadePlural": "caixas",
     "nome": "Manga e Água de Coco",
     "linha": "Tododia",
     "preco": 34.9,
@@ -37,6 +49,9 @@
   },
   {
     "id": "acerola-hibisco",
+    "categoria": "Sabonetes",
+    "unidade": "caixa",
+    "unidadePlural": "caixas",
     "nome": "Acerola e Hibisco",
     "linha": "Tododia",
     "preco": 34.9,
@@ -46,6 +61,9 @@
   },
   {
     "id": "algodao",
+    "categoria": "Sabonetes",
+    "unidade": "caixa",
+    "unidadePlural": "caixas",
     "nome": "Algodão",
     "linha": "Tododia",
     "preco": 34.9,
@@ -56,6 +74,9 @@
   },
   {
     "id": "nectar-de-mel",
+    "categoria": "Sabonetes",
+    "unidade": "caixa",
+    "unidadePlural": "caixas",
     "nome": "Néctar de Mel",
     "linha": "Tododia",
     "preco": 34.9,
@@ -66,6 +87,9 @@
   },
   {
     "id": "caramelo-salgado",
+    "categoria": "Sabonetes",
+    "unidade": "caixa",
+    "unidadePlural": "caixas",
     "nome": "Caramelo Salgado",
     "linha": "Tododia Edição Especial",
     "preco": 34.9,
@@ -75,6 +99,9 @@
   },
   {
     "id": "pistache-em-creme",
+    "categoria": "Sabonetes",
+    "unidade": "caixa",
+    "unidadePlural": "caixas",
     "nome": "Pistache em Creme",
     "linha": "Tododia Edição Especial",
     "preco": 34.9,
@@ -84,6 +111,9 @@
   },
   {
     "id": "macadamia",
+    "categoria": "Sabonetes",
+    "unidade": "caixa",
+    "unidadePlural": "caixas",
     "nome": "Macadâmia",
     "linha": "Tododia",
     "preco": 34.9,
@@ -91,5 +121,53 @@
     "imagem": null,
     "cor": "#c9a67f",
     "descricao": "Sabonete em barra da linha Natura Tododia."
+  },
+  {
+    "id": "body-splash-algodao",
+    "categoria": "Body Splash",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Body Splash Algodão",
+    "linha": "Tododia · Body Splash",
+    "preco": 96.9,
+    "estoque": 3,
+    "imagem": "img/body-splash-algodao.png",
+    "descricao": "Body splash suave e confortável com notas florais. Frasco de 200 ml."
+  },
+  {
+    "id": "body-splash-macadamia",
+    "categoria": "Body Splash",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Body Splash Macadâmia",
+    "linha": "Tododia · Body Splash",
+    "preco": 96.9,
+    "estoque": 2,
+    "imagem": "img/body-splash-macadamia.png",
+    "descricao": "Body splash marcante e envolvente com toque cítrico. Frasco de 200 ml."
+  },
+  {
+    "id": "body-splash-morango-baunilha",
+    "categoria": "Body Splash",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Body Splash Morango e Baunilha Dourada",
+    "linha": "Tododia · Body Splash",
+    "preco": 96.9,
+    "estoque": 1,
+    "imagem": "img/body-splash-morango-baunilha.png",
+    "descricao": "Body splash deliciosa e irresistível com notas adocicadas. Frasco de 200 ml."
+  },
+  {
+    "id": "body-splash-nectar-de-mel",
+    "categoria": "Body Splash",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Body Splash Néctar de Mel",
+    "linha": "Tododia Edição Especial · Body Splash",
+    "preco": 96.9,
+    "estoque": 1,
+    "imagem": "img/body-splash-nectar-de-mel.png",
+    "descricao": "Edição especial. Body splash quente e delicada com notas adocicadas florais. Frasco de 200 ml."
   }
 ]
