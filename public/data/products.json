@@ -229,5 +229,29 @@
     "estoque": 1,
     "imagem": "img/sab-liq-roma-amora.png",
     "descricao": "Sabonete líquido em gel para o corpo. Mantém a pele hidratada e perfumada, com fórmula gentil. Frasco de 290 g / 300 ml."
+  },
+  {
+    "id": "desod-pele-uniforme",
+    "categoria": "Desodorantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Desodorante Roll-on Pele Uniforme (antigo Aclarar)",
+    "linha": "Tododia · Desodorante Roll-on",
+    "preco": 29.9,
+    "estoque": 3,
+    "imagem": "img/desod-pele-uniforme.png",
+    "descricao": "Desodorante antitranspirante roll-on 72 h. Previne o escurecimento irregular da pele. Secagem rápida, não mancha a roupa. 70 ml."
+  },
+  {
+    "id": "desod-erva-doce",
+    "categoria": "Desodorantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Desodorante Roll-on Erva Doce",
+    "linha": "Natura Erva Doce · Desodorante Roll-on",
+    "preco": 29.9,
+    "estoque": 10,
+    "imagem": "img/desod-erva-doce.png",
+    "descricao": "Desodorante antitranspirante roll-on 72 h. Proteção com performance. Secagem rápida, não mancha a roupa. 70 ml."
   }
 ]
