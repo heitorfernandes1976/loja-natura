@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sabonetes Natura Tododia</title>
+  <meta name="description" content="Sabonetes em barra Natura Tododia por R$ 34,90 a caixa. Estoque limitado, pedido pelo WhatsApp.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧼</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-conteudo">
+      <a class="marca" href="#" id="marca">Sabonetes Tododia</a>
+      <button class="botao-sacola" id="abrir-sacola" type="button" aria-label="Abrir sacola">
+        <span aria-hidden="true">🛍️</span>
+        <span class="botao-sacola-texto">Sacola</span>
+        <span class="contador" id="contador" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="destaque">
+    <div class="destaque-conteudo">
+      <p class="selo">Linha Natura Tododia</p>
+      <h1>Sabonetes em barra para o dia e para a noite</h1>
+      <p class="destaque-texto">Cada caixa por <strong>R$&nbsp;34,90</strong>. Estoque limitado: monte sua sacola e envie o pedido pelo WhatsApp.</p>
+      <a class="botao botao-principal" href="#produtos">Ver fragrâncias</a>
+    </div>
+  </section>
+
+  <main id="produtos" class="vitrine">
+    <h2>Fragrâncias disponíveis</h2>
+    <div class="grade" id="grade" aria-live="polite">
+      <p class="carregando">Carregando produtos…</p>
+    </div>
+    <noscript><p class="carregando">Ative o JavaScript para ver os produtos e montar o pedido.</p></noscript>
+  </main>
+
+  <footer class="rodape">
+    <p>Produtos da linha Natura Tododia. O pedido é combinado e confirmado pelo WhatsApp; a disponibilidade depende do estoque do momento.</p>
+  </footer>
+
+  <div class="fundo" id="fundo" hidden></div>
+  <aside class="sacola" id="sacola" role="dialog" aria-modal="true" aria-labelledby="titulo-sacola" aria-hidden="true">
+    <div class="sacola-topo">
+      <h2 id="titulo-sacola">Sua sacola</h2>
+      <button type="button" class="fechar" id="fechar-sacola" aria-label="Fechar sacola">×</button>
+    </div>
+
+    <p class="vazia" id="vazia">Sua sacola está vazia. Adicione uma fragrância para começar.</p>
+    <ul class="itens" id="itens"></ul>
+
+    <form class="pedido" id="pedido" novalidate>
+      <div class="total">
+        <span>Total</span>
+        <strong id="total">R$ 0,00</strong>
+      </div>
+
+      <label for="nome">Seu nome</label>
+      <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?" required>
+
+      <label for="obs">Observações <span class="opcional">(opcional)</span></label>
+      <textarea id="obs" name="obs" rows="2" placeholder="Endereço, forma de pagamento, horário de entrega…"></textarea>
+
+      <p class="erro" id="erro" role="alert"></p>
+      <div class="enviar-grupo" id="enviar-grupo">
+        <button type="submit" class="botao botao-whats" id="enviar">Enviar pedido pelo WhatsApp</button>
+      </div>
+      <button type="button" class="botao-link" id="limpar">Limpar sacola</button>
+      <p class="aviso" id="aviso" aria-live="polite"></p>
+    </form>
+  </aside>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

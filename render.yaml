@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: loja-natura
+    runtime: static
+    staticPublishPath: ./public

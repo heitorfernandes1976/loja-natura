@@ -1,0 +1,95 @@
+[
+  {
+    "id": "camomila-lavanda",
+    "nome": "Chá de Camomila e Lavanda",
+    "linha": "Tododia Todanoite",
+    "preco": 34.9,
+    "estoque": 4,
+    "imagem": "img/camomila-lavanda.png",
+    "descricao": "Sabonete em barra puro vegetal que perfuma e cuida da sua pele com fórmula gentil. Caixa com 5 unidades de 90 g."
+  },
+  {
+    "id": "alecrim-salvia",
+    "nome": "Alecrim e Sálvia",
+    "linha": "Tododia",
+    "preco": 34.9,
+    "estoque": 3,
+    "imagem": "img/alecrim-salvia.png",
+    "descricao": "Sabonete em barra puro vegetal, feito com base vegetal, livre de gordura animal. Caixa com 5 unidades de 90 g."
+  },
+  {
+    "id": "gengibre-tangerina",
+    "nome": "Flor de Gengibre e Tangerina",
+    "linha": "Tododia Energia",
+    "preco": 34.9,
+    "estoque": 2,
+    "imagem": "img/gengibre-tangerina.png",
+    "descricao": "Sabonete em barra energizante cremoso que perfuma e cuida da sua pele com fórmula gentil. Caixa com 5 unidades de 90 g."
+  },
+  {
+    "id": "manga-agua-de-coco",
+    "nome": "Manga e Água de Coco",
+    "linha": "Tododia",
+    "preco": 34.9,
+    "estoque": 2,
+    "imagem": "img/manga-agua-de-coco.png",
+    "descricao": "Sabonete em barra puro vegetal, feito com base vegetal, livre de gordura animal. Caixa com 5 unidades de 90 g."
+  },
+  {
+    "id": "acerola-hibisco",
+    "nome": "Acerola e Hibisco",
+    "linha": "Tododia",
+    "preco": 34.9,
+    "estoque": 2,
+    "imagem": "img/acerola-hibisco.png",
+    "descricao": "Sabonete em barra puro vegetal, feito com base vegetal, livre de gordura animal. Caixa com 5 unidades de 90 g."
+  },
+  {
+    "id": "algodao",
+    "nome": "Algodão",
+    "linha": "Tododia",
+    "preco": 34.9,
+    "estoque": 2,
+    "imagem": null,
+    "cor": "#e9dfd0",
+    "descricao": "Sabonete em barra da linha Natura Tododia."
+  },
+  {
+    "id": "nectar-de-mel",
+    "nome": "Néctar de Mel",
+    "linha": "Tododia",
+    "preco": 34.9,
+    "estoque": 1,
+    "imagem": null,
+    "cor": "#e0a92b",
+    "descricao": "Sabonete em barra da linha Natura Tododia."
+  },
+  {
+    "id": "caramelo-salgado",
+    "nome": "Caramelo Salgado",
+    "linha": "Tododia Edição Especial",
+    "preco": 34.9,
+    "estoque": 1,
+    "imagem": "img/caramelo-salgado.png",
+    "descricao": "Edição especial. Sabonete em barra puro vegetal, feito com base vegetal, livre de gordura animal. Caixa com 5 unidades de 90 g."
+  },
+  {
+    "id": "pistache-em-creme",
+    "nome": "Pistache em Creme",
+    "linha": "Tododia Edição Especial",
+    "preco": 34.9,
+    "estoque": 1,
+    "imagem": "img/pistache-em-creme.png",
+    "descricao": "Edição especial. Sabonete em barra puro vegetal, feito com base vegetal, livre de gordura animal. Caixa com 5 unidades de 90 g."
+  },
+  {
+    "id": "macadamia",
+    "nome": "Macadâmia",
+    "linha": "Tododia",
+    "preco": 34.9,
+    "estoque": 1,
+    "imagem": null,
+    "cor": "#c9a67f",
+    "descricao": "Sabonete em barra da linha Natura Tododia."
+  }
+]

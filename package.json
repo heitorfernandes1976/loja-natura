@@ -1,0 +1,12 @@
+{
+  "name": "loja-natura",
+  "version": "1.0.0",
+  "description": "Loja de sabonetes Natura Tododia, site estático com pedido por WhatsApp.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
