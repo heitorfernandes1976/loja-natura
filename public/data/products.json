@@ -169,5 +169,65 @@
     "estoque": 1,
     "imagem": "img/body-splash-nectar-de-mel.png",
     "descricao": "Edição especial. Body splash quente e delicada com notas adocicadas florais. Frasco de 200 ml."
+  },
+  {
+    "id": "sab-liq-manga-rosa",
+    "categoria": "Sabonete Líquido",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Sabonete Líquido Manga Rosa e Água de Coco",
+    "linha": "Tododia · Sabonete Líquido",
+    "preco": 50.9,
+    "estoque": 2,
+    "imagem": "img/sab-liq-manga-rosa.png",
+    "descricao": "Sabonete líquido em gel para o corpo. Limpeza gentil e fragrância refrescante. Frasco de 290 g / 300 ml."
+  },
+  {
+    "id": "sab-liq-cereja-avela",
+    "categoria": "Sabonete Líquido",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Sabonete Líquido Cereja e Avelã",
+    "linha": "Tododia · Sabonete Líquido",
+    "preco": 50.9,
+    "estoque": 1,
+    "imagem": "img/sab-liq-cereja-avela.png",
+    "descricao": "Sabonete líquido em gel para o corpo. Fórmula gentil e fragrância atraente. Frasco de 290 g / 300 ml."
+  },
+  {
+    "id": "sab-liq-camomila-lavanda",
+    "categoria": "Sabonete Líquido",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Sabonete Líquido Chá de Camomila e Lavanda",
+    "linha": "Tododia Todanoite · Sabonete Líquido",
+    "preco": 50.9,
+    "estoque": 1,
+    "imagem": "img/sab-liq-camomila-lavanda.png",
+    "descricao": "Sabonete líquido cremoso banho nas nuvens com fragrância relaxante. Frasco de 290 g / 300 ml."
+  },
+  {
+    "id": "sab-liq-macadamia",
+    "categoria": "Sabonete Líquido",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Sabonete Líquido Macadâmia",
+    "linha": "Tododia · Sabonete Líquido",
+    "preco": 50.9,
+    "estoque": 1,
+    "imagem": "img/sab-liq-macadamia.png",
+    "descricao": "Sabonete líquido cremoso para o corpo. Mantém a pele hidratada e perfumada, com fórmula gentil. Frasco de 300 ml."
+  },
+  {
+    "id": "sab-liq-roma-amora",
+    "categoria": "Sabonete Líquido",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Sabonete Líquido Romã e Flor de Amora",
+    "linha": "Tododia · Sabonete Líquido",
+    "preco": 50.9,
+    "estoque": 1,
+    "imagem": "img/sab-liq-roma-amora.png",
+    "descricao": "Sabonete líquido em gel para o corpo. Mantém a pele hidratada e perfumada, com fórmula gentil. Frasco de 290 g / 300 ml."
   }
 ]
