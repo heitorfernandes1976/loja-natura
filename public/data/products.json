@@ -253,5 +253,65 @@
     "estoque": 10,
     "imagem": "img/desod-erva-doce.png",
     "descricao": "Desodorante antitranspirante roll-on 72 h. Proteção com performance. Secagem rápida, não mancha a roupa. 70 ml."
+  },
+  {
+    "id": "hidr-macadamia",
+    "categoria": "Hidratantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Hidratante Macadâmia",
+    "linha": "Tododia · Creme para o Corpo",
+    "preco": 78.9,
+    "estoque": 3,
+    "imagem": "img/hidr-macadamia.png",
+    "descricao": "Creme para o corpo com nutrição prebiótica que se adapta às mudanças da sua pele. Frasco de 400 ml."
+  },
+  {
+    "id": "hidr-morango-baunilha",
+    "categoria": "Hidratantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Hidratante Morango e Baunilha Dourada",
+    "linha": "Tododia · Creme para o Corpo",
+    "preco": 78.9,
+    "estoque": 2,
+    "imagem": "img/hidr-morango-baunilha.png",
+    "descricao": "Creme para o corpo com nutrição prebiótica que se adapta às mudanças da sua pele. Frasco de 400 ml."
+  },
+  {
+    "id": "hidr-amora-pessego",
+    "categoria": "Hidratantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Hidratante Amora e Flor de Pêssego",
+    "linha": "Tododia Noites de Verão · Creme Sorbet",
+    "preco": 78.9,
+    "estoque": 1,
+    "imagem": "img/hidr-amora-pessego.png",
+    "descricao": "Creme sorbet para o corpo com nutrição prebiótica que se adapta às mudanças da sua pele. Frasco de 400 ml."
+  },
+  {
+    "id": "hidr-ameixa-baunilha",
+    "categoria": "Hidratantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Hidratante Ameixa e Flor de Baunilha",
+    "linha": "Tododia · Creme para o Corpo",
+    "preco": 78.9,
+    "estoque": 1,
+    "imagem": "img/hidr-ameixa-baunilha.png",
+    "descricao": "Creme para o corpo com nutrição prebiótica que se adapta às mudanças da sua pele. Frasco de 400 ml."
+  },
+  {
+    "id": "hidr-camomila-lavanda",
+    "categoria": "Hidratantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Hidratante Chá de Camomila e Lavanda",
+    "linha": "Tododia Todanoite · Creme Noturno",
+    "preco": 78.9,
+    "estoque": 1,
+    "imagem": "img/hidr-camomila-lavanda.png",
+    "descricao": "Creme noturno para o corpo com nutrição prebiótica + B5. Recupera sua pele enquanto você dorme. Frasco de 400 ml."
   }
 ]
