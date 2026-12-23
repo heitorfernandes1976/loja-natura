@@ -313,5 +313,41 @@
     "estoque": 1,
     "imagem": "img/hidr-camomila-lavanda.png",
     "descricao": "Creme noturno para o corpo com nutrição prebiótica + B5. Recupera sua pele enquanto você dorme. Frasco de 400 ml."
+  },
+  {
+    "id": "aguas-lavanda",
+    "categoria": "Águas",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Águas Lavanda",
+    "linha": "Natura Águas",
+    "preco": 119.9,
+    "estoque": 2,
+    "imagem": "img/aguas-lavanda.png",
+    "descricao": "Desodorante colônia Natura Águas Lavanda. Frasco de 170 ml."
+  },
+  {
+    "id": "aguas-lirio",
+    "categoria": "Águas",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Águas Lírio",
+    "linha": "Natura Águas",
+    "preco": 119.9,
+    "estoque": 2,
+    "imagem": "img/aguas-lirio.png",
+    "descricao": "Desodorante colônia Natura Águas Lírio. Frasco de 170 ml."
+  },
+  {
+    "id": "aguas-violeta",
+    "categoria": "Águas",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Águas Violeta (antigo Limiar)",
+    "linha": "Natura Águas",
+    "preco": 119.9,
+    "estoque": 2,
+    "imagem": "img/aguas-violeta.png",
+    "descricao": "Desodorante colônia Natura Águas Violeta (antigo Limiar). Frasco de 170 ml."
   }
 ]
