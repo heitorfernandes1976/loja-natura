@@ -457,5 +457,17 @@
     "estoque": 1,
     "imagem": "img/biografia-assinatura.jpg",
     "descricao": "Desodorante colônia feminino Natura Biografia Assinatura. Frasco de 100 ml."
+  },
+  {
+    "id": "luna",
+    "categoria": "Luna",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Luna",
+    "linha": "Natura Luna · Feminino",
+    "preco": 189.9,
+    "estoque": 2,
+    "imagem": "img/luna.jpg",
+    "descricao": "Desodorante colônia feminino Natura Luna. Frasco de 75 ml."
   }
 ]
