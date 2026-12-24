@@ -445,5 +445,17 @@
     "estoque": 1,
     "imagem": "img/natura-homem.png",
     "descricao": "Desodorante colônia masculino Natura Homem. Frasco de 100 ml."
+  },
+  {
+    "id": "biografia-assinatura",
+    "categoria": "Biografia",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Biografia Assinatura Feminino",
+    "linha": "Natura Biografia · Feminino",
+    "preco": 209.9,
+    "estoque": 1,
+    "imagem": "img/biografia-assinatura.jpg",
+    "descricao": "Desodorante colônia feminino Natura Biografia Assinatura. Frasco de 100 ml."
   }
 ]
