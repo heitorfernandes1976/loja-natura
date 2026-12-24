@@ -577,5 +577,17 @@
     "estoque": 1,
     "imagem": "img/desod-spray-natura-homem.png",
     "descricao": "Deo corporal masculino em spray. Fragrância Natura Homem. 100 ml."
+  },
+  {
+    "id": "sab-ekos-cupuacu",
+    "categoria": "Sabonetes",
+    "unidade": "caixa",
+    "unidadePlural": "caixas",
+    "nome": "Sabonete Ekos Cupuaçu",
+    "linha": "Natura Ekos · Sabonete em Barra",
+    "preco": 45.9,
+    "estoque": 1,
+    "imagem": "img/sab-ekos-cupuacu.png",
+    "descricao": "Caixa de sabonete em barra Natura Ekos Cupuaçu."
   }
 ]
