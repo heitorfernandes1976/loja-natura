@@ -385,5 +385,53 @@
     "estoque": 1,
     "imagem": "img/ekos-hortela-pimenta.png",
     "descricao": "Banho de cheiro. Frescor com óleo essencial de hortelã pimenta. Frasco de 150 ml."
+  },
+  {
+    "id": "kaiak-tradicional",
+    "categoria": "Kaiak",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Kaiak Tradicional Masculino",
+    "linha": "Natura Kaiak · Masculino",
+    "preco": 189.9,
+    "estoque": 3,
+    "imagem": "img/kaiak-tradicional.png",
+    "descricao": "Desodorante colônia masculino Kaiak Tradicional. Frasco de 100 ml."
+  },
+  {
+    "id": "kaiak-aventura",
+    "categoria": "Kaiak",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Kaiak Aventura Masculino",
+    "linha": "Natura Kaiak · Masculino",
+    "preco": 189.9,
+    "estoque": 2,
+    "imagem": "img/kaiak-aventura.png",
+    "descricao": "Desodorante colônia masculino Kaiak Aventura. Frasco de 100 ml."
+  },
+  {
+    "id": "kaiak-urbe",
+    "categoria": "Kaiak",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Kaiak Urbe Masculino",
+    "linha": "Natura Kaiak · Masculino",
+    "preco": 189.9,
+    "estoque": 2,
+    "imagem": "img/kaiak-urbe.png",
+    "descricao": "Desodorante colônia masculino Kaiak Urbe. Frasco de 100 ml."
+  },
+  {
+    "id": "kaiak-pulso",
+    "categoria": "Kaiak",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Kaiak Pulso Masculino",
+    "linha": "Natura Kaiak · Masculino",
+    "preco": 189.9,
+    "estoque": 1,
+    "imagem": "img/kaiak-pulso.png",
+    "descricao": "Desodorante colônia masculino Kaiak Pulso. Frasco de 100 ml."
   }
 ]
