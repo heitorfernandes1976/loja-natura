@@ -553,5 +553,29 @@
     "estoque": 1,
     "imagem": "img/maos-cereja-avela.png",
     "descricao": "Creme para mãos. Nutre com prebiótico, manteiga de cacau e óleo de linhaça. 50 ml."
+  },
+  {
+    "id": "desod-spray-kaiak-oceano",
+    "categoria": "Desodorantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Desodorante Spray Kaiak Oceano",
+    "linha": "Natura Kaiak · Deo Corporal Masculino",
+    "preco": 56.9,
+    "estoque": 1,
+    "imagem": "img/desod-spray-kaiak-oceano.png",
+    "descricao": "Deo corporal masculino em spray. Fragrância Kaiak Oceano. 100 ml."
+  },
+  {
+    "id": "desod-spray-natura-homem",
+    "categoria": "Desodorantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Desodorante Spray Natura Homem",
+    "linha": "Natura Homem · Deo Corporal Masculino",
+    "preco": 56.9,
+    "estoque": 1,
+    "imagem": "img/desod-spray-natura-homem.png",
+    "descricao": "Deo corporal masculino em spray. Fragrância Natura Homem. 100 ml."
   }
 ]
