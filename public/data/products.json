@@ -469,5 +469,17 @@
     "estoque": 2,
     "imagem": "img/luna.jpg",
     "descricao": "Desodorante colônia feminino Natura Luna. Frasco de 75 ml."
+  },
+  {
+    "id": "ilia-secreto",
+    "categoria": "Ilía",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Ilía Secreto",
+    "linha": "Natura Ilía · Feminino",
+    "preco": 199.9,
+    "estoque": 1,
+    "imagem": "img/ilia-secreto.jpg",
+    "descricao": "Deo parfum feminino Natura Ilía Secreto. Frasco de 50 ml."
   }
 ]
