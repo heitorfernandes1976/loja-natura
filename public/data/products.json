@@ -433,5 +433,17 @@
     "estoque": 1,
     "imagem": "img/kaiak-pulso.png",
     "descricao": "Desodorante colônia masculino Kaiak Pulso. Frasco de 100 ml."
+  },
+  {
+    "id": "natura-homem",
+    "categoria": "Natura Homem",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Colônia Natura Homem",
+    "linha": "Natura Homem · Masculino",
+    "preco": 214.9,
+    "estoque": 1,
+    "imagem": "img/natura-homem.png",
+    "descricao": "Desodorante colônia masculino Natura Homem. Frasco de 100 ml."
   }
 ]
