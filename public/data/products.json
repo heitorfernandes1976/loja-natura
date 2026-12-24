@@ -481,5 +481,41 @@
     "estoque": 1,
     "imagem": "img/ilia-secreto.jpg",
     "descricao": "Deo parfum feminino Natura Ilía Secreto. Frasco de 50 ml."
+  },
+  {
+    "id": "ekos-hidr-castanha",
+    "categoria": "Hidratantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Hidratante Ekos Castanha 200 ml",
+    "linha": "Natura Ekos · Creme para o Corpo",
+    "preco": 69.9,
+    "estoque": 1,
+    "imagem": "img/ekos-hidr-castanha.png",
+    "descricao": "Creme para o corpo. Potência antirressecamento, nutre a pele. Frasco de 200 ml."
+  },
+  {
+    "id": "ekos-hidr-andiroba",
+    "categoria": "Hidratantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Polpa Ekos Andiroba 200 ml",
+    "linha": "Natura Ekos · Polpa para o Corpo",
+    "preco": 69.9,
+    "estoque": 1,
+    "imagem": "img/ekos-hidr-andiroba.png",
+    "descricao": "Polpa para o corpo. Potência anticansaço, restaura a pele. Frasco de 200 ml."
+  },
+  {
+    "id": "ekos-hidr-maracuja",
+    "categoria": "Hidratantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Hidratante Ekos Maracujá 200 ml",
+    "linha": "Natura Ekos · Creme para o Corpo",
+    "preco": 69.9,
+    "estoque": 1,
+    "imagem": "img/ekos-hidr-maracuja.png",
+    "descricao": "Creme para o corpo. Potência antiestresse, acalma a pele. Frasco de 200 ml."
   }
 ]
