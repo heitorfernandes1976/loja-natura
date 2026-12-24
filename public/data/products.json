@@ -517,5 +517,17 @@
     "estoque": 1,
     "imagem": "img/ekos-hidr-maracuja.png",
     "descricao": "Creme para o corpo. Potência antiestresse, acalma a pele. Frasco de 200 ml."
+  },
+  {
+    "id": "ekos-hidr-cupuacu",
+    "categoria": "Hidratantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Hidratante Ekos Cupuaçu 400 ml",
+    "linha": "Natura Ekos · Creme Firmador",
+    "preco": 89.9,
+    "estoque": 2,
+    "imagem": "img/ekos-hidr-cupuacu.png",
+    "descricao": "Creme firmador para o corpo. Potência antiflacidez, revigora a pele. Frasco de 400 ml."
   }
 ]
