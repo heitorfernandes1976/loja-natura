@@ -349,5 +349,41 @@
     "estoque": 2,
     "imagem": "img/aguas-violeta.png",
     "descricao": "Desodorante colônia Natura Águas Violeta (antigo Limiar). Frasco de 170 ml."
+  },
+  {
+    "id": "ekos-maracuja",
+    "categoria": "Ekos",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Ekos Frescor Maracujá",
+    "linha": "Natura Ekos · Frescor",
+    "preco": 129.9,
+    "estoque": 2,
+    "imagem": "img/ekos-maracuja.png",
+    "descricao": "Frescor com aromático de maracujá. Frasco de 150 ml."
+  },
+  {
+    "id": "ekos-madeira-em-flor",
+    "categoria": "Ekos",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Ekos Frescor Madeira em Flor",
+    "linha": "Natura Ekos · Frescor",
+    "preco": 129.9,
+    "estoque": 1,
+    "imagem": "img/ekos-madeira-em-flor.png",
+    "descricao": "Frescor com óleo essencial de copaíba. Frasco de 150 ml."
+  },
+  {
+    "id": "ekos-hortela-pimenta",
+    "categoria": "Ekos",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Ekos Frescor Hortelã Pimenta (Banho de Cheiro)",
+    "linha": "Natura Ekos · Frescor",
+    "preco": 129.9,
+    "estoque": 1,
+    "imagem": "img/ekos-hortela-pimenta.png",
+    "descricao": "Banho de cheiro. Frescor com óleo essencial de hortelã pimenta. Frasco de 150 ml."
   }
 ]
