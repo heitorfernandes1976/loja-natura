@@ -589,5 +589,17 @@
     "estoque": 1,
     "imagem": "img/sab-ekos-cupuacu.png",
     "descricao": "Caixa de sabonete em barra Natura Ekos Cupuaçu."
+  },
+  {
+    "id": "sab-facial-natura-homem",
+    "categoria": "Natura Homem",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Sabonete Facial Esfoliante Natura Homem",
+    "linha": "Natura Homem · Cuidados Faciais",
+    "preco": 63.9,
+    "estoque": 1,
+    "imagem": "img/sab-facial-natura-homem.png",
+    "descricao": "Limpa e esfolia estimulando a renovação da pele. 75 ml."
   }
 ]
