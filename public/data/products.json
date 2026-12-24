@@ -529,5 +529,29 @@
     "estoque": 2,
     "imagem": "img/ekos-hidr-cupuacu.png",
     "descricao": "Creme firmador para o corpo. Potência antiflacidez, revigora a pele. Frasco de 400 ml."
+  },
+  {
+    "id": "maos-algodao",
+    "categoria": "Hidratantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Creme para Mãos Algodão 50 ml",
+    "linha": "Tododia · Creme para Mãos",
+    "preco": 39.9,
+    "estoque": 2,
+    "imagem": "img/maos-algodao.png",
+    "descricao": "Creme para mãos. Nutre com prebiótico, manteiga de cacau e óleo de linhaça. 50 ml."
+  },
+  {
+    "id": "maos-cereja-avela",
+    "categoria": "Hidratantes",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Creme para Mãos Cereja e Avelã 50 ml",
+    "linha": "Tododia · Creme para Mãos",
+    "preco": 39.9,
+    "estoque": 1,
+    "imagem": "img/maos-cereja-avela.png",
+    "descricao": "Creme para mãos. Nutre com prebiótico, manteiga de cacau e óleo de linhaça. 50 ml."
   }
 ]
