@@ -601,5 +601,41 @@
     "estoque": 1,
     "imagem": "img/sab-facial-natura-homem.png",
     "descricao": "Limpa e esfolia estimulando a renovação da pele. 75 ml."
+  },
+  {
+    "id": "aquavibe-lavanda",
+    "categoria": "Body Splash",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Aqua Vibe Lavanda",
+    "linha": "Avon Aqua Vibe · Body Splash",
+    "preco": 49.99,
+    "estoque": 1,
+    "imagem": "img/aquavibe-lavanda.png",
+    "descricao": "Body splash / colônia Avon Aqua Vibe Lavanda. Frasco de 250 ml."
+  },
+  {
+    "id": "aquavibe-jabuticaba",
+    "categoria": "Body Splash",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Aqua Vibe Jabuticaba",
+    "linha": "Avon Aqua Vibe · Body Splash",
+    "preco": 49.99,
+    "estoque": 1,
+    "imagem": "img/aquavibe-jabuticaba.png",
+    "descricao": "Body splash / colônia Avon Aqua Vibe Jabuticaba. Frasco de 250 ml."
+  },
+  {
+    "id": "aquavibe-alfazema",
+    "categoria": "Body Splash",
+    "unidade": "unidade",
+    "unidadePlural": "unidades",
+    "nome": "Aqua Vibe Alfazema",
+    "linha": "Avon Aqua Vibe · Body Splash",
+    "preco": 49.99,
+    "estoque": 1,
+    "imagem": "img/aquavibe-alfazema.png",
+    "descricao": "Body splash / colônia Avon Aqua Vibe Alfazema. Frasco de 250 ml."
   }
 ]
