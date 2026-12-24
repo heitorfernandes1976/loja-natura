@@ -8,7 +8,7 @@
     "linha": "Tododia Todanoite",
     "preco": 34.9,
     "estoque": 4,
-    "imagem": "img/camomila-lavanda.png",
+    "imagem": "img/camomila-lavanda.jpg",
     "descricao": "Sabonete em barra puro vegetal que perfuma e cuida da sua pele com fórmula gentil. Caixa com 5 unidades de 90 g."
   },
   {
@@ -20,7 +20,7 @@
     "linha": "Tododia",
     "preco": 34.9,
     "estoque": 3,
-    "imagem": "img/alecrim-salvia.png",
+    "imagem": "img/alecrim-salvia.jpg",
     "descricao": "Sabonete em barra puro vegetal, feito com base vegetal, livre de gordura animal. Caixa com 5 unidades de 90 g."
   },
   {
@@ -32,7 +32,7 @@
     "linha": "Tododia Energia",
     "preco": 34.9,
     "estoque": 2,
-    "imagem": "img/gengibre-tangerina.png",
+    "imagem": "img/gengibre-tangerina.jpg",
     "descricao": "Sabonete em barra energizante cremoso que perfuma e cuida da sua pele com fórmula gentil. Caixa com 5 unidades de 90 g."
   },
   {
@@ -44,7 +44,7 @@
     "linha": "Tododia",
     "preco": 34.9,
     "estoque": 2,
-    "imagem": "img/manga-agua-de-coco.png",
+    "imagem": "img/manga-agua-de-coco.jpg",
     "descricao": "Sabonete em barra puro vegetal, feito com base vegetal, livre de gordura animal. Caixa com 5 unidades de 90 g."
   },
   {
@@ -56,7 +56,7 @@
     "linha": "Tododia",
     "preco": 34.9,
     "estoque": 2,
-    "imagem": "img/acerola-hibisco.png",
+    "imagem": "img/acerola-hibisco.jpg",
     "descricao": "Sabonete em barra puro vegetal, feito com base vegetal, livre de gordura animal. Caixa com 5 unidades de 90 g."
   },
   {
@@ -68,8 +68,7 @@
     "linha": "Tododia",
     "preco": 34.9,
     "estoque": 2,
-    "imagem": null,
-    "cor": "#e9dfd0",
+    "imagem": "img/algodao.jpg",
     "descricao": "Sabonete em barra da linha Natura Tododia."
   },
   {
@@ -81,8 +80,7 @@
     "linha": "Tododia",
     "preco": 34.9,
     "estoque": 1,
-    "imagem": null,
-    "cor": "#e0a92b",
+    "imagem": "img/nectar-de-mel.jpg",
     "descricao": "Sabonete em barra da linha Natura Tododia."
   },
   {
@@ -94,7 +92,7 @@
     "linha": "Tododia Edição Especial",
     "preco": 34.9,
     "estoque": 1,
-    "imagem": "img/caramelo-salgado.png",
+    "imagem": "img/caramelo-salgado.jpg",
     "descricao": "Edição especial. Sabonete em barra puro vegetal, feito com base vegetal, livre de gordura animal. Caixa com 5 unidades de 90 g."
   },
   {
@@ -106,7 +104,7 @@
     "linha": "Tododia Edição Especial",
     "preco": 34.9,
     "estoque": 1,
-    "imagem": "img/pistache-em-creme.png",
+    "imagem": "img/pistache-em-creme.jpg",
     "descricao": "Edição especial. Sabonete em barra puro vegetal, feito com base vegetal, livre de gordura animal. Caixa com 5 unidades de 90 g."
   },
   {
@@ -118,8 +116,7 @@
     "linha": "Tododia",
     "preco": 34.9,
     "estoque": 1,
-    "imagem": null,
-    "cor": "#c9a67f",
+    "imagem": "img/macadamia.jpg",
     "descricao": "Sabonete em barra da linha Natura Tododia."
   },
   {
@@ -131,7 +128,7 @@
     "linha": "Tododia · Body Splash",
     "preco": 96.9,
     "estoque": 3,
-    "imagem": "img/body-splash-algodao.png",
+    "imagem": "img/body-splash-algodao.jpg",
     "descricao": "Body splash suave e confortável com notas florais. Frasco de 200 ml."
   },
   {
@@ -143,7 +140,7 @@
     "linha": "Tododia · Body Splash",
     "preco": 96.9,
     "estoque": 2,
-    "imagem": "img/body-splash-macadamia.png",
+    "imagem": "img/body-splash-macadamia.jpg",
     "descricao": "Body splash marcante e envolvente com toque cítrico. Frasco de 200 ml."
   },
   {
@@ -155,7 +152,7 @@
     "linha": "Tododia · Body Splash",
     "preco": 96.9,
     "estoque": 1,
-    "imagem": "img/body-splash-morango-baunilha.png",
+    "imagem": "img/body-splash-morango-baunilha.jpg",
     "descricao": "Body splash deliciosa e irresistível com notas adocicadas. Frasco de 200 ml."
   },
   {
@@ -167,7 +164,7 @@
     "linha": "Tododia Edição Especial · Body Splash",
     "preco": 96.9,
     "estoque": 1,
-    "imagem": "img/body-splash-nectar-de-mel.png",
+    "imagem": "img/body-splash-nectar-de-mel.jpg",
     "descricao": "Edição especial. Body splash quente e delicada com notas adocicadas florais. Frasco de 200 ml."
   },
   {
@@ -179,7 +176,7 @@
     "linha": "Tododia · Sabonete Líquido",
     "preco": 50.9,
     "estoque": 2,
-    "imagem": "img/sab-liq-manga-rosa.png",
+    "imagem": "img/sab-liq-manga-rosa.jpg",
     "descricao": "Sabonete líquido em gel para o corpo. Limpeza gentil e fragrância refrescante. Frasco de 290 g / 300 ml."
   },
   {
@@ -191,7 +188,7 @@
     "linha": "Tododia · Sabonete Líquido",
     "preco": 50.9,
     "estoque": 1,
-    "imagem": "img/sab-liq-cereja-avela.png",
+    "imagem": "img/sab-liq-cereja-avela.jpg",
     "descricao": "Sabonete líquido em gel para o corpo. Fórmula gentil e fragrância atraente. Frasco de 290 g / 300 ml."
   },
   {
@@ -203,7 +200,7 @@
     "linha": "Tododia Todanoite · Sabonete Líquido",
     "preco": 50.9,
     "estoque": 1,
-    "imagem": "img/sab-liq-camomila-lavanda.png",
+    "imagem": "img/sab-liq-camomila-lavanda.jpg",
     "descricao": "Sabonete líquido cremoso banho nas nuvens com fragrância relaxante. Frasco de 290 g / 300 ml."
   },
   {
@@ -215,7 +212,7 @@
     "linha": "Tododia · Sabonete Líquido",
     "preco": 50.9,
     "estoque": 1,
-    "imagem": "img/sab-liq-macadamia.png",
+    "imagem": "img/sab-liq-macadamia.jpg",
     "descricao": "Sabonete líquido cremoso para o corpo. Mantém a pele hidratada e perfumada, com fórmula gentil. Frasco de 300 ml."
   },
   {
@@ -227,7 +224,7 @@
     "linha": "Tododia · Sabonete Líquido",
     "preco": 50.9,
     "estoque": 1,
-    "imagem": "img/sab-liq-roma-amora.png",
+    "imagem": "img/sab-liq-roma-amora.jpg",
     "descricao": "Sabonete líquido em gel para o corpo. Mantém a pele hidratada e perfumada, com fórmula gentil. Frasco de 290 g / 300 ml."
   },
   {
@@ -239,7 +236,7 @@
     "linha": "Tododia · Desodorante Roll-on",
     "preco": 29.9,
     "estoque": 3,
-    "imagem": "img/desod-pele-uniforme.png",
+    "imagem": "img/desod-pele-uniforme.jpg",
     "descricao": "Desodorante antitranspirante roll-on 72 h. Previne o escurecimento irregular da pele. Secagem rápida, não mancha a roupa. 70 ml."
   },
   {
@@ -251,7 +248,7 @@
     "linha": "Natura Erva Doce · Desodorante Roll-on",
     "preco": 29.9,
     "estoque": 10,
-    "imagem": "img/desod-erva-doce.png",
+    "imagem": "img/desod-erva-doce.jpg",
     "descricao": "Desodorante antitranspirante roll-on 72 h. Proteção com performance. Secagem rápida, não mancha a roupa. 70 ml."
   },
   {
@@ -263,7 +260,7 @@
     "linha": "Tododia · Creme para o Corpo",
     "preco": 78.9,
     "estoque": 3,
-    "imagem": "img/hidr-macadamia.png",
+    "imagem": "img/hidr-macadamia.jpg",
     "descricao": "Creme para o corpo com nutrição prebiótica que se adapta às mudanças da sua pele. Frasco de 400 ml."
   },
   {
@@ -275,7 +272,7 @@
     "linha": "Tododia · Creme para o Corpo",
     "preco": 78.9,
     "estoque": 2,
-    "imagem": "img/hidr-morango-baunilha.png",
+    "imagem": "img/hidr-morango-baunilha.jpg",
     "descricao": "Creme para o corpo com nutrição prebiótica que se adapta às mudanças da sua pele. Frasco de 400 ml."
   },
   {
@@ -287,7 +284,7 @@
     "linha": "Tododia Noites de Verão · Creme Sorbet",
     "preco": 78.9,
     "estoque": 1,
-    "imagem": "img/hidr-amora-pessego.png",
+    "imagem": "img/hidr-amora-pessego.jpg",
     "descricao": "Creme sorbet para o corpo com nutrição prebiótica que se adapta às mudanças da sua pele. Frasco de 400 ml."
   },
   {
@@ -299,7 +296,7 @@
     "linha": "Tododia · Creme para o Corpo",
     "preco": 78.9,
     "estoque": 1,
-    "imagem": "img/hidr-ameixa-baunilha.png",
+    "imagem": "img/hidr-ameixa-baunilha.jpg",
     "descricao": "Creme para o corpo com nutrição prebiótica que se adapta às mudanças da sua pele. Frasco de 400 ml."
   },
   {
@@ -311,7 +308,7 @@
     "linha": "Tododia Todanoite · Creme Noturno",
     "preco": 78.9,
     "estoque": 1,
-    "imagem": "img/hidr-camomila-lavanda.png",
+    "imagem": "img/hidr-camomila-lavanda.jpg",
     "descricao": "Creme noturno para o corpo com nutrição prebiótica + B5. Recupera sua pele enquanto você dorme. Frasco de 400 ml."
   },
   {
@@ -323,7 +320,7 @@
     "linha": "Natura Águas",
     "preco": 119.9,
     "estoque": 2,
-    "imagem": "img/aguas-lavanda.png",
+    "imagem": "img/aguas-lavanda.jpg",
     "descricao": "Desodorante colônia Natura Águas Lavanda. Frasco de 170 ml."
   },
   {
@@ -335,7 +332,7 @@
     "linha": "Natura Águas",
     "preco": 119.9,
     "estoque": 2,
-    "imagem": "img/aguas-lirio.png",
+    "imagem": "img/aguas-lirio.jpg",
     "descricao": "Desodorante colônia Natura Águas Lírio. Frasco de 170 ml."
   },
   {
@@ -347,7 +344,7 @@
     "linha": "Natura Águas",
     "preco": 119.9,
     "estoque": 2,
-    "imagem": "img/aguas-violeta.png",
+    "imagem": "img/aguas-violeta.jpg",
     "descricao": "Desodorante colônia Natura Águas Violeta (antigo Limiar). Frasco de 170 ml."
   },
   {
@@ -359,7 +356,7 @@
     "linha": "Natura Ekos · Frescor",
     "preco": 129.9,
     "estoque": 2,
-    "imagem": "img/ekos-maracuja.png",
+    "imagem": "img/ekos-maracuja.jpg",
     "descricao": "Frescor com aromático de maracujá. Frasco de 150 ml."
   },
   {
@@ -371,7 +368,7 @@
     "linha": "Natura Ekos · Frescor",
     "preco": 129.9,
     "estoque": 1,
-    "imagem": "img/ekos-madeira-em-flor.png",
+    "imagem": "img/ekos-madeira-em-flor.jpg",
     "descricao": "Frescor com óleo essencial de copaíba. Frasco de 150 ml."
   },
   {
@@ -383,7 +380,7 @@
     "linha": "Natura Ekos · Frescor",
     "preco": 129.9,
     "estoque": 1,
-    "imagem": "img/ekos-hortela-pimenta.png",
+    "imagem": "img/ekos-hortela-pimenta.jpg",
     "descricao": "Banho de cheiro. Frescor com óleo essencial de hortelã pimenta. Frasco de 150 ml."
   },
   {
@@ -395,7 +392,7 @@
     "linha": "Natura Kaiak · Masculino",
     "preco": 189.9,
     "estoque": 3,
-    "imagem": "img/kaiak-tradicional.png",
+    "imagem": "img/kaiak-tradicional.jpg",
     "descricao": "Desodorante colônia masculino Kaiak Tradicional. Frasco de 100 ml."
   },
   {
@@ -407,7 +404,7 @@
     "linha": "Natura Kaiak · Masculino",
     "preco": 189.9,
     "estoque": 2,
-    "imagem": "img/kaiak-aventura.png",
+    "imagem": "img/kaiak-aventura.jpg",
     "descricao": "Desodorante colônia masculino Kaiak Aventura. Frasco de 100 ml."
   },
   {
@@ -419,7 +416,7 @@
     "linha": "Natura Kaiak · Masculino",
     "preco": 189.9,
     "estoque": 2,
-    "imagem": "img/kaiak-urbe.png",
+    "imagem": "img/kaiak-urbe.jpg",
     "descricao": "Desodorante colônia masculino Kaiak Urbe. Frasco de 100 ml."
   },
   {
@@ -431,7 +428,7 @@
     "linha": "Natura Kaiak · Masculino",
     "preco": 189.9,
     "estoque": 1,
-    "imagem": "img/kaiak-pulso.png",
+    "imagem": "img/kaiak-pulso.jpg",
     "descricao": "Desodorante colônia masculino Kaiak Pulso. Frasco de 100 ml."
   },
   {
@@ -443,7 +440,7 @@
     "linha": "Natura Homem · Masculino",
     "preco": 214.9,
     "estoque": 1,
-    "imagem": "img/natura-homem.png",
+    "imagem": "img/natura-homem.jpg",
     "descricao": "Desodorante colônia masculino Natura Homem. Frasco de 100 ml."
   },
   {
@@ -491,7 +488,7 @@
     "linha": "Natura Ekos · Creme para o Corpo",
     "preco": 69.9,
     "estoque": 1,
-    "imagem": "img/ekos-hidr-castanha.png",
+    "imagem": "img/ekos-hidr-castanha.jpg",
     "descricao": "Creme para o corpo. Potência antirressecamento, nutre a pele. Frasco de 200 ml."
   },
   {
@@ -503,7 +500,7 @@
     "linha": "Natura Ekos · Polpa para o Corpo",
     "preco": 69.9,
     "estoque": 1,
-    "imagem": "img/ekos-hidr-andiroba.png",
+    "imagem": "img/ekos-hidr-andiroba.jpg",
     "descricao": "Polpa para o corpo. Potência anticansaço, restaura a pele. Frasco de 200 ml."
   },
   {
@@ -515,7 +512,7 @@
     "linha": "Natura Ekos · Creme para o Corpo",
     "preco": 69.9,
     "estoque": 1,
-    "imagem": "img/ekos-hidr-maracuja.png",
+    "imagem": "img/ekos-hidr-maracuja.jpg",
     "descricao": "Creme para o corpo. Potência antiestresse, acalma a pele. Frasco de 200 ml."
   },
   {
@@ -527,7 +524,7 @@
     "linha": "Natura Ekos · Creme Firmador",
     "preco": 89.9,
     "estoque": 2,
-    "imagem": "img/ekos-hidr-cupuacu.png",
+    "imagem": "img/ekos-hidr-cupuacu.jpg",
     "descricao": "Creme firmador para o corpo. Potência antiflacidez, revigora a pele. Frasco de 400 ml."
   },
   {
@@ -539,7 +536,7 @@
     "linha": "Tododia · Creme para Mãos",
     "preco": 39.9,
     "estoque": 2,
-    "imagem": "img/maos-algodao.png",
+    "imagem": "img/maos-algodao.jpg",
     "descricao": "Creme para mãos. Nutre com prebiótico, manteiga de cacau e óleo de linhaça. 50 ml."
   },
   {
@@ -551,7 +548,7 @@
     "linha": "Tododia · Creme para Mãos",
     "preco": 39.9,
     "estoque": 1,
-    "imagem": "img/maos-cereja-avela.png",
+    "imagem": "img/maos-cereja-avela.jpg",
     "descricao": "Creme para mãos. Nutre com prebiótico, manteiga de cacau e óleo de linhaça. 50 ml."
   },
   {
@@ -563,7 +560,7 @@
     "linha": "Natura Kaiak · Deo Corporal Masculino",
     "preco": 56.9,
     "estoque": 1,
-    "imagem": "img/desod-spray-kaiak-oceano.png",
+    "imagem": "img/desod-spray-kaiak-oceano.jpg",
     "descricao": "Deo corporal masculino em spray. Fragrância Kaiak Oceano. 100 ml."
   },
   {
@@ -575,7 +572,7 @@
     "linha": "Natura Homem · Deo Corporal Masculino",
     "preco": 56.9,
     "estoque": 1,
-    "imagem": "img/desod-spray-natura-homem.png",
+    "imagem": "img/desod-spray-natura-homem.jpg",
     "descricao": "Deo corporal masculino em spray. Fragrância Natura Homem. 100 ml."
   },
   {
@@ -587,7 +584,7 @@
     "linha": "Natura Ekos · Sabonete em Barra",
     "preco": 45.9,
     "estoque": 1,
-    "imagem": "img/sab-ekos-cupuacu.png",
+    "imagem": "img/sab-ekos-cupuacu.jpg",
     "descricao": "Caixa de sabonete em barra Natura Ekos Cupuaçu."
   },
   {
@@ -599,7 +596,7 @@
     "linha": "Natura Homem · Cuidados Faciais",
     "preco": 63.9,
     "estoque": 1,
-    "imagem": "img/sab-facial-natura-homem.png",
+    "imagem": "img/sab-facial-natura-homem.jpg",
     "descricao": "Limpa e esfolia estimulando a renovação da pele. 75 ml."
   },
   {
@@ -611,7 +608,7 @@
     "linha": "Avon Aqua Vibe · Body Splash",
     "preco": 49.99,
     "estoque": 1,
-    "imagem": "img/aquavibe-lavanda.png",
+    "imagem": "img/aquavibe-lavanda.jpg",
     "descricao": "Body splash / colônia Avon Aqua Vibe Lavanda. Frasco de 250 ml."
   },
   {
@@ -623,7 +620,7 @@
     "linha": "Avon Aqua Vibe · Body Splash",
     "preco": 49.99,
     "estoque": 1,
-    "imagem": "img/aquavibe-jabuticaba.png",
+    "imagem": "img/aquavibe-jabuticaba.jpg",
     "descricao": "Body splash / colônia Avon Aqua Vibe Jabuticaba. Frasco de 250 ml."
   },
   {
@@ -635,7 +632,7 @@
     "linha": "Avon Aqua Vibe · Body Splash",
     "preco": 49.99,
     "estoque": 1,
-    "imagem": "img/aquavibe-alfazema.png",
+    "imagem": "img/aquavibe-alfazema.jpg",
     "descricao": "Body splash / colônia Avon Aqua Vibe Alfazema. Frasco de 250 ml."
   }
 ]
