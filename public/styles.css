@@ -1,16 +1,18 @@
 :root {
-  --fundo: #faf6f0;
+  --fundo: #fcfaf5;
   --cartao: #ffffff;
-  --tinta: #2b2320;
-  --suave: #6f625b;
-  --linha: #eadfd3;
-  --destaque: #b5482a;
-  --destaque-escuro: #933a21;
+  --tinta: #172033;
+  --suave: #5a6475;
+  --linha: #e9dfc7;
+  --destaque: #162447;
+  --destaque-escuro: #0b1426;
+  --ouro: #f5c451;
+  --ouro-claro: #fde68a;
   --whats: #1f8f4e;
   --whats-escuro: #17713d;
   --aviso: #b26a00;
   --raio: 14px;
-  --sombra: 0 2px 10px rgba(60, 40, 25, 0.08);
+  --sombra: 0 2px 10px rgba(11, 20, 38, 0.08);
 }
 
 * { box-sizing: border-box; }
@@ -32,12 +34,23 @@ button, input, textarea { font: inherit; color: inherit; }
   outline-offset: 2px;
 }
 
+/* ---------- Faixa Festiva ---------- */
+.faixa-festa {
+  background: #0b1426;
+  color: var(--ouro-claro);
+  text-align: center;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(245, 196, 81, 0.4);
+}
+
 /* ---------- Topo ---------- */
 .topo {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(250, 246, 240, 0.92);
+  background: rgba(252, 250, 245, 0.94);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--linha);
 }
@@ -83,37 +96,44 @@ button, input, textarea { font: inherit; color: inherit; }
 
 /* ---------- Destaque ---------- */
 .destaque {
-  background: linear-gradient(135deg, #f6dfcf 0%, #f3e9c9 50%, #dfe9cf 100%);
+  background: linear-gradient(135deg, #0b1426 0%, #162447 55%, #262040 100%);
+  color: #fff;
+  border-bottom: 4px solid var(--ouro);
 }
 
 .destaque-conteudo {
   max-width: 1100px;
   margin: 0 auto;
-  padding: 48px 20px;
+  padding: 52px 20px;
 }
 
 .selo {
   display: inline-block;
   margin: 0 0 12px;
-  padding: 4px 12px;
-  background: rgba(255, 255, 255, 0.7);
+  padding: 5px 14px;
+  background: rgba(253, 230, 138, 0.14);
+  border: 1px solid rgba(253, 230, 138, 0.55);
   border-radius: 999px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--destaque-escuro);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ouro-claro);
 }
 
 .destaque h1 {
   margin: 0 0 12px;
-  max-width: 620px;
+  max-width: 640px;
   font-size: clamp(1.8rem, 5vw, 2.8rem);
   line-height: 1.15;
+  color: #fff;
 }
 
 .destaque-texto {
-  margin: 0 0 22px;
-  max-width: 540px;
-  font-size: 1.1rem;
+  margin: 0 0 24px;
+  max-width: 560px;
+  font-size: 1.08rem;
+  color: rgba(255, 251, 235, 0.9);
 }
 
 /* ---------- Botões ---------- */
@@ -129,10 +149,11 @@ button, input, textarea { font: inherit; color: inherit; }
 }
 
 .botao-principal {
-  background: var(--destaque);
-  color: #fff;
+  background: var(--ouro);
+  color: var(--destaque-escuro);
+  box-shadow: 0 4px 14px rgba(245, 196, 81, 0.3);
 }
-.botao-principal:hover { background: var(--destaque-escuro); }
+.botao-principal:hover { background: var(--ouro-claro); }
 
 .botao-whats {
   width: 100%;
