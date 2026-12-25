@@ -31,7 +31,7 @@
     "nome": "Flor de Gengibre e Tangerina",
     "linha": "Tododia Energia",
     "preco": 34.9,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "img/gengibre-tangerina.jpg",
     "descricao": "Sabonete em barra energizante cremoso que perfuma e cuida da sua pele com fórmula gentil. Caixa com 5 unidades de 90 g."
   },
@@ -67,7 +67,7 @@
     "nome": "Algodão",
     "linha": "Tododia",
     "preco": 34.9,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "img/algodao.jpg",
     "descricao": "Sabonete em barra da linha Natura Tododia."
   },
@@ -79,7 +79,7 @@
     "nome": "Néctar de Mel",
     "linha": "Tododia",
     "preco": 34.9,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "img/nectar-de-mel.jpg",
     "descricao": "Sabonete em barra da linha Natura Tododia."
   },
@@ -115,7 +115,7 @@
     "nome": "Macadâmia",
     "linha": "Tododia",
     "preco": 34.9,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "img/macadamia.jpg",
     "descricao": "Sabonete em barra da linha Natura Tododia."
   },
@@ -199,7 +199,7 @@
     "nome": "Sabonete Líquido Chá de Camomila e Lavanda",
     "linha": "Tododia Todanoite · Sabonete Líquido",
     "preco": 50.9,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "img/sab-liq-camomila-lavanda.jpg",
     "descricao": "Sabonete líquido cremoso banho nas nuvens com fragrância relaxante. Frasco de 290 g / 300 ml."
   },
@@ -211,7 +211,7 @@
     "nome": "Sabonete Líquido Macadâmia",
     "linha": "Tododia · Sabonete Líquido",
     "preco": 50.9,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "img/sab-liq-macadamia.jpg",
     "descricao": "Sabonete líquido cremoso para o corpo. Mantém a pele hidratada e perfumada, com fórmula gentil. Frasco de 300 ml."
   },
@@ -223,7 +223,7 @@
     "nome": "Sabonete Líquido Romã e Flor de Amora",
     "linha": "Tododia · Sabonete Líquido",
     "preco": 50.9,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "img/sab-liq-roma-amora.jpg",
     "descricao": "Sabonete líquido em gel para o corpo. Mantém a pele hidratada e perfumada, com fórmula gentil. Frasco de 290 g / 300 ml."
   },
@@ -259,7 +259,7 @@
     "nome": "Hidratante Macadâmia",
     "linha": "Tododia · Creme para o Corpo",
     "preco": 78.9,
-    "estoque": 3,
+    "estoque": 2,
     "imagem": "img/hidr-macadamia.jpg",
     "descricao": "Creme para o corpo com nutrição prebiótica que se adapta às mudanças da sua pele. Frasco de 400 ml."
   },
